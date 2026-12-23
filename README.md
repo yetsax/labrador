@@ -2,7 +2,7 @@
 
 **A world simulation in which agents learn by trying things and by watching each other.**
 
-![The studio: a valley with agents, their needs and a timeline](assets/studio.jpg)
+![Labrador: how does knowledge spread?](assets/cover.jpg)
 
 Labrador is a virtual world lab. It started under the Turkish name *Sanal Dünya* ("virtual world"), which the interface still shows. The agents start with basic needs and almost no knowledge. They have to find out what is edible, which materials can be combined and whom to copy. The question behind it: how does knowledge appear, and how does it spread?
 
@@ -15,6 +15,10 @@ Labrador is a virtual world lab. It started under the Turkish name *Sanal Dünya
 - **Timeline.** Go back to any point, change one thing and continue in a separate branch.
 - **Choice of mind.** Rule-based agents, or language models running locally through Ollama.
 - **3D studio.** Edit terrain, inspect agents and follow events in the browser.
+
+![The studio: a valley with agents, their needs and a timeline](assets/studio.jpg)
+
+<sub>The studio. The interface is in Turkish.</sub>
 
 ## An example experiment
 
