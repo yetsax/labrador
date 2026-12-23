@@ -1,10 +1,10 @@
-# Virtual World Lab
+# Labrador
 
 **A world simulation in which agents learn by trying things and by watching each other.**
 
 ![The studio: a valley with agents, their needs and a timeline](assets/studio.jpg)
 
-The project is called *Sanal Dünya* ("virtual world") in Turkish. Its agents start with basic needs and almost no knowledge. They have to find out what is edible, which materials can be combined and whom to copy. The question behind it: how does knowledge appear, and how does it spread?
+Labrador is a virtual world lab. It started under the Turkish name *Sanal Dünya* ("virtual world"), which the interface still shows. The agents start with basic needs and almost no knowledge. They have to find out what is edible, which materials can be combined and whom to copy. The question behind it: how does knowledge appear, and how does it spread?
 
 > This repository is the project page. The source code is private.
 
