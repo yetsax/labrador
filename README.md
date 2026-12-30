@@ -63,13 +63,13 @@ I followed every device that passed its test on day 1 for three more days, again
 
 | | People ask before they build | People tell each other at every meeting |
 | --- | ---: | ---: |
-| Others who heard of it after one day | 0.7 | 1.6 |
-| Others who heard of it after three days | 1.4 | 2.3 |
-| Discoveries that nobody else heard of | 31 % | 20 % |
-| Discoveries that reached at least half of the others | 5 % | 18 % |
-| Devices per world that passed | 13.6 | 13.7 |
+| Others who heard of it after one day | 0.8 | 1.6 |
+| Others who heard of it after three days | 1.5 | 2.4 |
+| Discoveries that nobody else heard of | 31 % | 19 % |
+| Discoveries that reached at least half of the others | 4 % | 17 % |
+| Devices per world that passed | 13.5 | 13.7 |
 
-There are about nine others in each world. Talking more often carries a discovery further, but it hardly adds successful devices (+0.16 per world, 95 % interval 0.00 to 0.33). Most discoveries stay in a small circle, probably because people only talk to those who are near them.
+There are about nine others in each world. Talking more often carries a discovery further, but it hardly adds successful devices (+0.16 per world, 95 % interval −0.01 to 0.32). Most discoveries stay in a small circle, probably because people only talk to those who are near them.
 
 ![The path of one discovery on the map](assets/spread.jpg)
 
